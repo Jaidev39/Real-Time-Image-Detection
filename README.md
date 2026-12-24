@@ -1,5 +1,7 @@
 # Real-Time Image Detection
 
+> Early prototype built in 2020–2021 while learning JavaScript, p5.js, and ml5.js.
+
 A webcam-based browser computer-vision prototype that detects objects in real time.
 
 ## Overview
